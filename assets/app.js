@@ -255,8 +255,7 @@
       (b.potenciadores.indexOf("con") === 0 ? '<span class="pot">⚡ Potenciadores</span>' : "") + "</div>" +
       '<div class="vs-row">' + av(b.creador1, b.foto1, "blue") + '<span class="vs-word">VS</span>' + right + "</div>" +
       '<svg class="wave" aria-hidden="true" viewBox="0 0 340 16" preserveAspectRatio="none"><path d="M0 16 V10 Q 21 0 42 10 Q 63 0 85 10 Q 106 0 127 10 Q 148 0 170 10 Q 191 0 212 10 Q 233 0 255 10 Q 276 0 297 10 Q 318 0 340 10 V16 Z" fill="#fff"/></svg></div>' +
-      '<div class="date-stamp"><b>' + di.num + "</b><small>" + di.mes + "</small><span>" + hora12(b.hora) + "</span></div>" +
-      '<div class="bcard-body"><div class="names"><b>' + userLink(b.creador1) + "</b><span>vs " + (b.creador2 ? userLink(b.creador2) : "Tu lugar") + "</span></div>" +
+      '<div class="bcard-body"><div class="date-stamp"><b>' + di.num + "</b><small>" + di.mes + "</small><span>" + hora12(b.hora) + "</span></div><div class="names"><b>' + userLink(b.creador1) + "</b><span>vs " + (b.creador2 ? userLink(b.creador2) : "Tu lugar") + "</span></div>" +
       '<div class="divider"></div><div class="bcard-foot">' + foot + "</div></div></article>";
   }
 

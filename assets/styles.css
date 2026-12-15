@@ -152,11 +152,11 @@ img{max-width:100%}
 .bcard .vs-row .avatar.red{box-shadow:0 0 0 6px rgba(225,38,45,.3)}
 .bcard .vs-row .avatar.open{box-shadow:none}
 .bcard .vs-word{font-family:Montserrat,sans-serif;font-style:italic;font-weight:900;font-size:42px;color:var(--yellow)}
-.date-stamp{position:absolute;right:20px;top:150px;width:78px;display:flex;flex-direction:column;align-items:center;border-radius:14px;overflow:hidden;background:var(--red);color:#fff;box-shadow:0 8px 18px rgba(225,38,45,.35)}
+.date-stamp{position:absolute;z-index:2;right:20px;top:-22px;width:78px;display:flex;flex-direction:column;align-items:center;border-radius:14px;overflow:hidden;background:var(--red);color:#fff;box-shadow:0 8px 18px rgba(225,38,45,.35)}
 .date-stamp b{padding-top:8px;font-family:Montserrat,sans-serif;font-weight:900;font-size:30px;line-height:1}
 .date-stamp small{font-weight:700;font-size:13px;letter-spacing:1px}
 .date-stamp span{width:100%;margin-top:6px;padding:5px 0;text-align:center;background:var(--red-dark);font-size:12px;font-weight:800}
-.bcard-body{display:flex;flex-direction:column;gap:14px;padding:14px 20px 20px;flex:1}
+.bcard-body{position:relative;display:flex;flex-direction:column;gap:14px;padding:14px 20px 20px;flex:1}
 .names{display:flex;flex-direction:column;gap:2px;padding:0 96px 0 14px;border-left:3px solid var(--red);min-height:44px}
 .names b{font-family:Montserrat,sans-serif;font-weight:900;font-size:18px;color:var(--navy);overflow-wrap:anywhere}
 .names span{font-size:14px;font-weight:600;color:var(--muted)}
